@@ -1,0 +1,122 @@
+You are improving an existing React + Tailwind product page for an industrial product (C60 concrete mixer, similar to Cemen Tech).
+
+IMPORTANT:
+- Do NOT rebuild the page from scratch
+- Improve the existing UI/UX, animations, and visual quality
+- Keep current structure and sections
+- Focus on making it premium, interactive, and high-performance
+
+-----------------------------------
+GOAL
+-----------------------------------
+Upgrade this page to a top-tier, portfolio-quality product website that looks like a premium SaaS/product company (Apple/Tesla-level polish).
+
+-----------------------------------
+1. HERO SECTION IMPROVEMENTS
+-----------------------------------
+- Add subtle background animation:
+  - slow zoom (scale 1 → 1.05)
+  - or parallax effect on scroll
+- Add gradient overlay (left side darker for text readability)
+- Increase headline size and spacing
+- Add smooth fade-in animation for:
+  - headline
+  - subheadline
+  - buttons
+- Improve CTA buttons:
+  - hover scale effect
+  - glow or border animation
+
+-----------------------------------
+2. TYPOGRAPHY IMPROVEMENTS
+-----------------------------------
+- Increase size of all section headings
+- Improve hierarchy:
+  - Headings → bold and large
+  - Subtext → lighter color (gray-400)
+- Increase line-height for readability
+- Add consistent spacing between sections
+
+-----------------------------------
+3. FEATURE CARDS (MAKE THEM INTERACTIVE)
+-----------------------------------
+For all feature cards:
+- Add hover animation:
+  - slight lift (translateY(-5px))
+  - subtle shadow or glow
+- Add smooth transition (300ms)
+- Add icon animation (slight scale or rotate on hover)
+
+-----------------------------------
+4. STATS SECTION
+-----------------------------------
+- Add animated counters (count up on scroll)
+- Add subtle fade-in when section appears
+- Highlight numbers with stronger contrast
+
+-----------------------------------
+5. "CONTROL THE FORMULA" SECTION (CRITICAL FIX)
+-----------------------------------
+Improve the right-side visual:
+
+Replace static UI with:
+- animated system panel OR
+- moving progress bars OR
+- step-based animation showing flow
+
+Add:
+- glowing lines or animated indicators
+- subtle motion to make it feel like a real system interface
+
+-----------------------------------
+6. COMPARISON TABLE (ENHANCE)
+-----------------------------------
+- Highlight the C60 column with:
+  - background tint OR glow
+- Add hover effect on rows
+- Add checkmark animation (fade/scale in)
+
+-----------------------------------
+7. USE CASE CARDS (BOTTOM IMAGES)
+-----------------------------------
+- Add hover effects:
+  - zoom image slightly
+  - dark overlay with text highlight
+- Add smooth transition
+- Add subtle gradient overlay on images
+
+-----------------------------------
+8. MICRO-INTERACTIONS (VERY IMPORTANT)
+-----------------------------------
+Add across entire site:
+- Button hover effects (scale + color shift)
+- Smooth scroll reveal animations (fade + slide up)
+- Navbar:
+  - underline animation on hover
+  - sticky background blur on scroll
+
+-----------------------------------
+9. PERFORMANCE OPTIMIZATION
+-----------------------------------
+- Lazy load all images
+- Optimize large images
+- Avoid heavy animation libraries
+- Keep animations smooth (no lag)
+
+-----------------------------------
+10. CODE QUALITY
+-----------------------------------
+- Keep components modular
+- Reuse animation classes
+- Clean Tailwind structure
+
+-----------------------------------
+FINAL GOAL
+-----------------------------------
+This should feel like a premium, interactive product page that demonstrates:
+- Strong frontend engineering
+- Advanced UI/UX thinking
+- Attention to detail
+- Performance awareness
+
+Do not make it flashy. Make it smooth, clean, and professional.

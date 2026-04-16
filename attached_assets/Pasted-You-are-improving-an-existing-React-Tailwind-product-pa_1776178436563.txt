@@ -1,0 +1,149 @@
+You are improving an existing React + Tailwind product page for an industrial product (C60 volumetric concrete mixer, similar to Cemen Tech).
+
+IMPORTANT:
+- Do NOT rebuild the site
+- Enhance the existing design, animations, and interactivity
+- Keep layout and content structure
+- Make it feel like a premium, high-end product website
+
+-----------------------------------
+GOAL
+-----------------------------------
+Upgrade this into a top-tier, portfolio-quality product page with:
+- Smooth interactions
+- Premium UI polish
+- Optional lightweight 3D elements
+- Excellent performance
+
+-----------------------------------
+1. HERO SECTION (ADD PREMIUM MOTION)
+-----------------------------------
+- Add subtle animation:
+  - slow zoom (scale 1 → 1.05) OR parallax scroll
+- Add gradient overlay (left dark → right transparent)
+- Animate content:
+  - headline (fade + slide up)
+  - subheadline (delay fade)
+  - buttons (fade + slight scale)
+- Improve CTA buttons:
+  - hover scale (1.05)
+  - glow or border animation
+
+OPTIONAL 3D (ONLY if lightweight):
+- Add a subtle 3D rotating concrete mixer using React Three Fiber
+- Keep it minimal (low-poly or optimized model)
+- Pause animation when off-screen
+
+-----------------------------------
+2. TYPOGRAPHY & SPACING
+-----------------------------------
+- Increase section headings size by ~10–15%
+- Improve hierarchy:
+  - headings → bold
+  - body text → gray-400
+- Increase line-height for readability
+- Add more vertical spacing between sections
+
+-----------------------------------
+3. FEATURE CARDS (MAKE INTERACTIVE)
+-----------------------------------
+For all cards:
+- Add hover effects:
+  - translateY(-6px)
+  - soft shadow or orange glow
+- Add smooth transition (300ms ease)
+- Animate icons:
+  - slight scale or rotate on hover
+
+-----------------------------------
+4. STATS SECTION (MAKE DYNAMIC)
+-----------------------------------
+- Add count-up animation on scroll
+- Add fade-in effect when visible
+- Slight highlight glow on numbers
+
+-----------------------------------
+5. “CONTROL THE FORMULA” SECTION (ENHANCE VISUAL)
+-----------------------------------
+Improve right-side UI panel:
+
+- Add animated bars or system metrics
+- Animate values changing slowly
+- Add glowing lines or pulse effects
+- Create feeling of a “live system dashboard”
+
+-----------------------------------
+6. COMPARISON TABLE (ENHANCE UX)
+-----------------------------------
+- Highlight C60 column with:
+  - background tint or glow
+- Add row hover effect
+- Animate checkmarks (fade + scale)
+
+-----------------------------------
+7. USE CASE CARDS (IMAGE INTERACTION)
+-----------------------------------
+For image cards:
+- Add hover:
+  - zoom image (scale 1.05)
+  - dark overlay fade
+  - title slide-up animation
+- Smooth transitions (300ms)
+
+-----------------------------------
+8. GLOBAL MICRO-INTERACTIONS
+-----------------------------------
+Across entire site:
+
+- Buttons:
+  - scale + color shift on hover
+- Scroll animations:
+  - fade + slide-up for sections
+- Navbar:
+  - underline animation on hover
+  - sticky with blur background
+
+-----------------------------------
+9. OPTIONAL 3D ENHANCEMENT (KEEP LIGHTWEIGHT)
+-----------------------------------
+If adding 3D:
+
+- Use React Three Fiber
+- Add:
+  - subtle rotating mixer OR
+  - floating geometric industrial shapes
+- Keep FPS smooth (optimize textures)
+- Lazy load 3D component
+- Disable or simplify on mobile
+
+-----------------------------------
+10. PERFORMANCE OPTIMIZATION
+-----------------------------------
+- Lazy load all images and 3D assets
+- Compress images
+- Avoid heavy animations
+- Keep bundle size minimal
+- Ensure smooth performance on mobile
+
+-----------------------------------
+11. CODE QUALITY
+-----------------------------------
+- Keep components modular
+- Reuse animation utilities
+- Clean Tailwind classes
+- Maintain readability
+
+-----------------------------------
+FINAL RESULT
+-----------------------------------
+The website should feel:
+- Premium and modern
+- Smooth and interactive
+- Technically impressive but not overdone
+
+It should demonstrate:
+- Strong frontend engineering
+- Advanced UI/UX thinking
+- Performance awareness
+
+Do NOT make it flashy. Focus on smooth, clean, professional experience.

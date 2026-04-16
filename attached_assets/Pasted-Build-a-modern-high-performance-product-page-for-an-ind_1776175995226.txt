@@ -1,0 +1,198 @@
+Build a modern, high-performance product page for an industrial equipment company similar to Cemen Tech (volumetric concrete mixers).
+
+IMPORTANT:
+I will provide a screenshot and website link for reference.
+- Use them ONLY to understand the product and content
+- DO NOT copy layout, text, or design
+- Create a completely new, modern, premium UI/UX
+
+-----------------------------------
+TECH STACK
+-----------------------------------
+- React (Vite or Next.js)
+- Tailwind CSS
+- Framer Motion for animations
+- Optional: React Three Fiber (lightweight 3D)
+- Focus on performance (lazy loading, optimized assets)
+
+-----------------------------------
+DESIGN STYLE
+-----------------------------------
+- Dark, industrial premium theme (black, charcoal, metallic grey)
+- Accent colors: orange or electric blue
+- Clean, futuristic, Apple/Tesla-style UI
+- Smooth animations, no lag
+- Strong typography and spacing
+
+-----------------------------------
+PRODUCT CONTENT (C60 MIXER)
+-----------------------------------
+Use this content as reference. Rewrite and improve clarity. Do not copy text directly.
+
+Product Name: C60 Volumetric Concrete Mixer
+
+Overview:
+A high-capacity mobile concrete mixer designed for on-site concrete production with precision, flexibility, and efficiency.
+
+Key Features:
+- High-capacity concrete production
+- On-demand mixing (reduces waste)
+- Precise material control system
+- Durable, heavy-duty design
+- Ideal for large-scale construction
+
+Benefits:
+- Reduces material waste and cost
+- Improves job site efficiency
+- Real-time mix adjustments
+- Works in remote locations
+
+Specifications:
+- Truck-mounted system
+- Automated/digital controls
+- Built for rugged environments
+
+Use Cases:
+- Infrastructure projects
+- Road construction
+- Commercial builds
+- Remote job sites
+
+-----------------------------------
+PAGE STRUCTURE (FOLLOW EXACTLY)
+-----------------------------------
+
+1. HERO SECTION
+- Badge: "Volumetric Technology"
+- Headline: "C60: High-Volume Concrete. On Your Terms."
+- Subheadline:
+  "Deliver precise, on-demand concrete production directly at the job site with unmatched efficiency and control."
+- CTA buttons:
+  - Primary: Get a Quote
+  - Secondary: Explore Features
+- Right side:
+  - 3D mixer truck OR animated image
+- Add subtle animation and parallax
+
+-----------------------------------
+
+2. FEATURE SECTION
+Title: "Engineered for Performance and Precision"
+
+Display 4–6 feature cards:
+- On-Demand Mixing
+- High Output Capacity
+- Precision Control
+- Rugged Design
+- Reduced Waste
+- Mobile Flexibility
+
+Add icons + hover animations
+
+-----------------------------------
+
+3. HOW IT WORKS (INTERACTIVE)
+Title: "Concrete Production, Reinvented"
+
+Steps:
+1. Load materials
+2. Mix on-site
+3. Adjust in real time
+4. Pour instantly
+
+Layout:
+- Left: text steps
+- Right: animation or illustration
+
+-----------------------------------
+
+4. BENEFITS COMPARISON
+Title: "Why Volumetric Beats Traditional Mixing"
+
+Create a comparison table:
+
+Feature | Traditional | C60
+Waste | High | Minimal
+Flexibility | Low | High
+Real-Time Control | No | Yes
+Cost Efficiency | Medium | High
+
+Highlight the C60 column
+
+-----------------------------------
+
+5. STATS SECTION (ANIMATED)
+- 40% Less Waste
+- 2x Efficiency
+- Real-Time Control
+- High Output Capacity
+
+Use animated counters
+
+-----------------------------------
+
+6. USE CASES
+Title: "Built for Every Job Site"
+
+Cards:
+- Infrastructure
+- Road Construction
+- Remote Projects
+- Commercial Builds
+
+Add images + overlay effect
+
+-----------------------------------
+
+7. SPECIFICATIONS
+Title: "Technical Specifications"
+
+Display as table or tabs:
+- Capacity
+- Engine
+- Dimensions
+- Control System
+
+-----------------------------------
+
+8. FINAL CTA
+Title: "Ready to Transform Your Concrete Operations?"
+
+Buttons:
+- Get a Quote
+- Contact Sales
+
+Use strong visual background
+
+-----------------------------------
+
+9. FOOTER
+- Navigation links
+- Contact info
+- Clean modern layout
+
+-----------------------------------
+PERFORMANCE REQUIREMENTS
+-----------------------------------
+- Lazy load images and 3D assets
+- Optimize animations (no lag)
+- Fully responsive (mobile-first)
+- Minimal bundle size
+
+-----------------------------------
+CODE QUALITY
+-----------------------------------
+- Modular React components
+- Reusable UI components
+- Clean folder structure
+
+-----------------------------------
+GOAL
+-----------------------------------
+Build a portfolio-quality product page that demonstrates:
+- Strong frontend engineering
+- Modern UI/UX design
+- Performance optimization
+- Ability to simplify complex industrial products
+
+This should look like a premium product website, not a template.
