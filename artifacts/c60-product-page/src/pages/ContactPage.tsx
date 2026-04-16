@@ -12,6 +12,9 @@ export default function ContactPage() {
     details: "",
   });
 
+  const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
+
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -21,6 +24,7 @@ export default function ContactPage() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setLoading(true);
 
     await fetch(
       "https://docs.google.com/forms/d/e/1FAIpQLSdeCCuGB_NNhb4VQIsij6_zfdop5YYEXJevFZhHskMxDiUMiw/formResponse",
@@ -39,7 +43,8 @@ export default function ContactPage() {
       }
     );
 
-    alert("Submitted successfully!");
+    setSubmitted(true);
+    setLoading(false);
   };
 
   return (
@@ -48,9 +53,6 @@ export default function ContactPage() {
         <h1 className="text-4xl md:text-6xl font-display font-bold uppercase tracking-tight">
           Contact <span className="text-gradient">Sales</span>
         </h1>
-        <p className="mt-4 max-w-2xl text-muted-foreground text-lg leading-relaxed">
-          Share your job-site needs and our team will map the best C60 configuration for your crew.
-        </p>
 
         <div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="border border-border bg-card p-6 md:p-8">
@@ -58,37 +60,68 @@ export default function ContactPage() {
               Request Callback
             </h2>
 
-            <form className="space-y-4" onSubmit={handleSubmit}>
-              <input
-                className="w-full bg-background border border-border px-4 py-3 text-sm"
-                placeholder="Full name"
-                aria-label="Full name"
-                onChange={handleChange}
-              />
-              <input
-                className="w-full bg-background border border-border px-4 py-3 text-sm"
-                placeholder="Company email"
-                aria-label="Company email"
-                onChange={handleChange}
-              />
-              <input
-                className="w-full bg-background border border-border px-4 py-3 text-sm"
-                placeholder="Phone number"
-                aria-label="Phone number"
-                onChange={handleChange}
-              />
-              <textarea
-                className="w-full bg-background border border-border px-4 py-3 text-sm min-h-28"
-                placeholder="Tell us about your project volume and timeline."
-                aria-label="Project details"
-                onChange={handleChange}
-              />
-              <Button className="rounded-none uppercase font-display font-bold tracking-wider px-7">
-                Submit Request
-              </Button>
-            </form>
+            {submitted ? (
+              // ✅ THANK YOU UI
+              <div className="text-center py-10">
+                <h3 className="text-2xl font-bold mb-2">✅ Request Sent!</h3>
+                <p className="text-muted-foreground mb-4">
+                  Thanks! Our team will contact you soon.
+                </p>
+
+                <Button
+                  onClick={() => {
+                    setSubmitted(false);
+                    setFormData({
+                      name: "",
+                      email: "",
+                      phone: "",
+                      details: "",
+                    });
+                  }}
+                >
+                  Send Another Request
+                </Button>
+              </div>
+            ) : (
+              // ✅ ORIGINAL FORM (UNCHANGED UI)
+              <form className="space-y-4" onSubmit={handleSubmit}>
+                <input
+                  className="w-full bg-background border border-border px-4 py-3 text-sm"
+                  placeholder="Full name"
+                  aria-label="Full name"
+                  onChange={handleChange}
+                />
+                <input
+                  className="w-full bg-background border border-border px-4 py-3 text-sm"
+                  placeholder="Company email"
+                  aria-label="Company email"
+                  onChange={handleChange}
+                />
+                <input
+                  className="w-full bg-background border border-border px-4 py-3 text-sm"
+                  placeholder="Phone number"
+                  aria-label="Phone number"
+                  onChange={handleChange}
+                />
+                <textarea
+                  className="w-full bg-background border border-border px-4 py-3 text-sm min-h-28"
+                  placeholder="Tell us about your project volume and timeline."
+                  aria-label="Project details"
+                  onChange={handleChange}
+                />
+
+                <Button
+                  type="submit"
+                  className="rounded-none uppercase font-display font-bold tracking-wider px-7"
+                  disabled={loading}
+                >
+                  {loading ? "Submitting..." : "Submit Request"}
+                </Button>
+              </form>
+            )}
           </div>
 
+          {/* RIGHT SIDE (UNCHANGED) */}
           <div className="border border-border bg-card p-6 md:p-8">
             <h2 className="font-display text-2xl uppercase tracking-wide mb-5">
               Direct Contact
@@ -104,6 +137,7 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
       <CTA />
     </main>
   );
